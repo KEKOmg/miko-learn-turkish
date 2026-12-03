@@ -1,16 +1,23 @@
-[English](../README.md)
-
-# Miko Learn Turkish
-
-Miko помогает русскоязычным пользователям изучать турецкий на iPhone. Курс рассчитан на уровни **A1 и A2**: 28 уроков, 217 упражнений и 9 типов заданий. Пройденные уроки можно открывать заново в режиме практики.
-
 <p align="center">
-  <a href="media/home.png"><img src="media/home.png" width="235" alt="Главный экран Miko"></a>
-  <a href="media/course.png"><img src="media/course.png" width="235" alt="Карта курса"></a>
-  <a href="media/lesson.png"><img src="media/lesson.png" width="235" alt="Упражнение на перевод Merhaba"></a>
+  <img src="media/miko-cover.png" width="100%" alt="Miko Learn Turkish — iOS-приложение для изучения турецкого от A1 до A2">
 </p>
 
-<p align="center"><sub>Главный экран · Карта курса · Первый урок. Снимки с симулятора iPhone 16 Pro.</sub></p>
+<p align="center">Короткие интерактивные уроки турецкого для русскоязычных пользователей.</p>
+<p align="center"><strong>28 уроков</strong> &nbsp;·&nbsp; <strong>217 упражнений</strong> &nbsp;·&nbsp; <strong>9 типов заданий</strong></p>
+<p align="center"><a href="../README.md">English version</a></p>
+
+## Экраны приложения
+
+<p align="center">
+  <img src="media/miko-gallery.png" width="100%" alt="Три экрана Miko: дневная цель, карта курса A1 и A2 и упражнение с правильным ответом">
+</p>
+
+<p align="center">
+  <a href="media/home.png">Главный экран</a> &nbsp;·&nbsp;
+  <a href="media/course.png">Карта курса</a> &nbsp;·&nbsp;
+  <a href="media/lesson.png">Первый урок</a><br>
+  <sub>Полноразмерные снимки с симулятора iPhone 16 Pro</sub>
+</p>
 
 ## Что внутри
 
